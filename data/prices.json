@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-06T16:29:42.734910+00:00",
+  "updated_at": "2026-12-07T00:28:28.901320+00:00",
   "fx_rates": {
-    "EURGBP": 0.8339099884033203
+    "EURGBP": 0.8335599899291992
   },
   "current": {
     "VWCE": {
@@ -34,7 +34,7 @@
     },
     "VETA": {
       "price_native": 19.8335,
-      "price_eur": 23.7837,
+      "price_eur": 23.7937,
       "currency": "GBP",
       "needs_fx": true,
       "source": "yfinance"
