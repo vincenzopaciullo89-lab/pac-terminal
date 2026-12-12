@@ -2,35 +2,35 @@
   "tickers": {
     "VWCE": {
       "consecutive_failures": 0,
-      "last_success": "2026-12-12T09:50:00.886420+00:00",
+      "last_success": "2026-12-12T23:15:33.781754+00:00",
       "last_source": "yfinance",
       "alert_needed": false
     },
     "CSNDX": {
       "consecutive_failures": 0,
-      "last_success": "2026-12-12T09:50:01.132012+00:00",
+      "last_success": "2026-12-12T23:15:33.966855+00:00",
       "last_source": "yfinance",
       "alert_needed": false
     },
     "CSPX": {
       "consecutive_failures": 0,
-      "last_success": "2026-12-12T09:50:01.419230+00:00",
+      "last_success": "2026-12-12T23:15:34.165629+00:00",
       "last_source": "yfinance",
       "alert_needed": false
     },
     "SWDA": {
       "consecutive_failures": 0,
-      "last_success": "2026-12-12T09:50:01.656881+00:00",
+      "last_success": "2026-12-12T23:15:34.382240+00:00",
       "last_source": "yfinance",
       "alert_needed": false
     },
     "VETA": {
       "consecutive_failures": 0,
-      "last_success": "2026-12-12T09:50:01.891827+00:00",
+      "last_success": "2026-12-12T23:15:34.571865+00:00",
       "last_source": "yfinance",
       "alert_needed": false,
       "last_failure": "2026-09-07T13:35:58.816088+00:00"
     }
   },
-  "updated_at": "2026-12-12T09:50:00.193590+00:00"
+  "updated_at": "2026-12-12T23:15:33.170075+00:00"
 }
