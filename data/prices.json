@@ -1,40 +1,40 @@
 {
-  "updated_at": "2026-12-11T09:19:29.281278+00:00",
+  "updated_at": "2026-12-12T00:41:12.672762+00:00",
   "fx_rates": {
-    "EURGBP": 0.8353099822998047
+    "EURGBP": 0.8337200284004211
   },
   "current": {
     "VWCE": {
-      "price_native": 161.64,
-      "price_eur": 161.64,
+      "price_native": 165.48,
+      "price_eur": 165.48,
       "currency": "EUR",
       "needs_fx": false,
       "source": "yfinance"
     },
     "CSNDX": {
-      "price_native": 1362.85,
-      "price_eur": 1362.85,
+      "price_native": 1405.49,
+      "price_eur": 1405.49,
       "currency": "EUR",
       "needs_fx": false,
       "source": "yfinance"
     },
     "CSPX": {
-      "price_native": 697.63,
-      "price_eur": 697.63,
+      "price_native": 714.69,
+      "price_eur": 714.69,
       "currency": "EUR",
       "needs_fx": false,
       "source": "yfinance"
     },
     "SWDA": {
-      "price_native": 124.07,
-      "price_eur": 124.07,
+      "price_native": 127.04,
+      "price_eur": 127.04,
       "currency": "EUR",
       "needs_fx": false,
       "source": "yfinance"
     },
     "VETA": {
-      "price_native": 19.8895,
-      "price_eur": 23.8109,
+      "price_native": 19.9235,
+      "price_eur": 23.8971,
       "currency": "GBP",
       "needs_fx": true,
       "source": "yfinance"
