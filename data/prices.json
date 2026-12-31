@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-31T15:33:58.841171+00:00",
+  "updated_at": "2026-12-31T23:48:06.619270+00:00",
   "fx_rates": {
-    "EURGBP": 0.8327000141143799
+    "EURGBP": 0.8319900035858154
   },
   "current": {
     "VWCE": {
@@ -19,8 +19,8 @@
       "source": "yfinance"
     },
     "CSPX": {
-      "price_native": 745.01,
-      "price_eur": 745.01,
+      "price_native": 750.24,
+      "price_eur": 750.24,
       "currency": "EUR",
       "needs_fx": false,
       "source": "yfinance"
@@ -34,7 +34,7 @@
     },
     "VETA": {
       "price_native": 19.6215,
-      "price_eur": 23.5637,
+      "price_eur": 23.5838,
       "currency": "GBP",
       "needs_fx": true,
       "source": "yfinance"
